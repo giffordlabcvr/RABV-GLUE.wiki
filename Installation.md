@@ -38,7 +38,7 @@ Alternatively, if you prefer to build the project locally from scratch, follow t
 
 ```
    Mode path: /
-   GLUE> run file buildRABVProject.glue
+   GLUE> run file buildRabvProject.glue
 ```
 
 The prebuilt database allows for quick setup, while the local build process allows for more customization.
