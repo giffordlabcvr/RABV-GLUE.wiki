@@ -4,6 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
+5. **[Usage](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Usage-Overview)**
 
 ## GLUE Concepts
 
