@@ -1,7 +1,6 @@
-
 **RABV-GLUE** extends GLUE's [**core schema**](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Core-Schema) through the incorporation of additional fields in the sequence table, and several custom tables.
 
-Schema extensions for **RABV-GLUE** are defined in **[this project build file](https://github.com/giffordlabcvr/RABV-GLUE/blob/master/glue/dengueSchemaExtensions.glue)**.
+Schema extensions for **RABV-GLUE** are defined in **[this project build file](https://github.com/giffordlabcvr/RABV-GLUE/blob/master/glue/rabvSchemaExtensions.glue)**.
 
 ## Fields added to 'sequence' table
 
