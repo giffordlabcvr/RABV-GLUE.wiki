@@ -1,6 +1,6 @@
 ### Overview
 
-A brief overview of the biological functions and properties of the RABV genome features [defined in RABV-GLUE](https://github.com/giffordlabcvr/RABV-GLUE/blob/master/glue/rabvFeatures.glue):
+Genome features included in RABV-GLUE are defined in **[this project build file](https://github.com/giffordlabcvr/RABV-GLUE/blob/master/glue/rabvFeatures.glue)**.
 
 The rabies virus (RABV) genome is a single-stranded, negative-sense RNA virus from the *Lyssavirus* genus. It consists of approximately 12,000 nucleotides and includes five key open reading frames (ORFs) and several non-coding regions:
 
