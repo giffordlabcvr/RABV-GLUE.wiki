@@ -5,6 +5,7 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
+## GLUE Concepts
 
 1. **[[Project Data Model]]**
 2. **[[Interacting with Projects]]**
