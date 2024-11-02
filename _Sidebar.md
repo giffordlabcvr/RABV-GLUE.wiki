@@ -20,9 +20,7 @@
 1. **[[Database Schema Extensions]]**
 2. **[[Genome Features]]**
 3. **[[Sequence Data]]**
-4. **[[Constrained Alignment Tree]]**
-5. **[[Phylogenetic Trees]]**
-6. **[[Genotyping Tools]]**
+4. **[[Genotyping Tools]]**
 
 ## NCBI Extension Project
 
