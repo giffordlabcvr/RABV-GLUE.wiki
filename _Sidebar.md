@@ -3,7 +3,8 @@
 1. **[Home](https://github.com/giffordlabcvr/RABV-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[[Installation]]**
+4. **[[Docker Installation]]**
+4. **[[Native Installation]]**
 5. **[Usage](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Usage-Overview)**
 
 ## GLUE Concepts
