@@ -1,4 +1,4 @@
-## Steps to Native Installation
+## Native Installation of RABV-GLUE
 
 1. **Install GLUE Software Framework**  If you haven't installed GLUE yet, follow the [native installation instructions](https://github.com/giffordlabcvr/gluetools/wiki/Native-Installation) in the [GLUE User Guide](https://github.com/giffordlabcvr/gluetools/wiki).
 
