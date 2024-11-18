@@ -84,8 +84,6 @@ This User Guide contains detailed instructions on how to interact with the rabv 
 Hints & Tips for Using Docker-Based GLUE
 ----------------------------------------
 
-<br>
-
 ### Adjusting Console Log Level
 
 By default, the Docker-based GLUE console operates at the highest verbosity level (`FINEST`), which provides detailed output for debugging purposes. To adjust the console output to a more typical level, such as `INFO`, use the following command:
@@ -97,9 +95,9 @@ OK
 
 This change reduces the amount of information displayed, making the console output more concise and easier to follow during regular usage.
 
-* * * * *
-
 <br>
+
+* * * * *
 
 ### Using a Custom Working Directory
 
@@ -130,9 +128,9 @@ Mode path: /
 Option load-save-path: /opt/rabv
 ```
 
-* * * * *
-
 <br>
+
+* * * * *
 
 ### Using Host File System for Preferences and History
 
@@ -144,9 +142,9 @@ To use `.gluerc` and `.glue_history` files from the host file system rather than
 
 This setup ensures that your GLUE console preferences and command history persist across sessions.
 
-* * * * *
-
 <br>
+
+* * * * *
 
 ###  What Happens When You Shut Down Your Computer?
 
@@ -158,5 +156,6 @@ docker start gluetools-mysql
 
 This command restarts the container, making the database available again for use with GLUE. Note that this persistence only applies to the container itself, and not to the Docker image. If you remove the container with docker rm, all data stored within it will be lost.
 
+<br>
 
 * * * * *
