@@ -84,6 +84,8 @@ This User Guide contains detailed instructions on how to interact with the rabv 
 Hints & Tips for Using Docker-Based GLUE
 ----------------------------------------
 
+<br>
+
 ### Adjusting Console Log Level
 
 By default, the Docker-based GLUE console operates at the highest verbosity level (`FINEST`), which provides detailed output for debugging purposes. To adjust the console output to a more typical level, such as `INFO`, use the following command:
@@ -94,6 +96,10 @@ OK
 ```
 
 This change reduces the amount of information displayed, making the console output more concise and easier to follow during regular usage.
+
+* * * * *
+
+<br>
 
 ### Using a Custom Working Directory
 
@@ -124,6 +130,10 @@ Mode path: /
 Option load-save-path: /opt/rabv
 ```
 
+* * * * *
+
+<br>
+
 ### Using Host File System for Preferences and History
 
 To use `.gluerc` and `.glue_history` files from the host file system rather than the container file system, map your home directory using the `--volume` option in the `docker run` command:
@@ -133,6 +143,10 @@ To use `.gluerc` and `.glue_history` files from the host file system rather than
 ```
 
 This setup ensures that your GLUE console preferences and command history persist across sessions.
+
+* * * * *
+
+<br>
 
 ###  What Happens When You Shut Down Your Computer?
 
