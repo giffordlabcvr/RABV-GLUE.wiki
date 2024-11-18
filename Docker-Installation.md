@@ -110,6 +110,20 @@ Mode path: /
 Option load-save-path: /opt/rabv
 ```
 
+You should see the rabv project when you tell the console to list projects as follows:
+
+```
+GLUE> list project
++======+===============================================+
+| name |                  description                  |
++======+===============================================+
+| rabv | Core GLUE project for the rabies virus (RABV) |
++======+===============================================+
+Projects found: 1
+```
+
+This User Guide contains detailed instructions on how to interact with the rabv project.
+
 ### Using Host File System for Preferences and History
 
 To use `.gluerc` and `.glue_history` files from the host file system rather than the container file system, map your home directory using the `--volume` option in the `docker run` command:
