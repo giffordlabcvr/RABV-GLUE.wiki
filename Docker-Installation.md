@@ -7,6 +7,10 @@ GLUE is packaged into two Docker images:
 
 -   **[`cvrbioinformatics/gluetools`](https://hub.docker.com/repository/docker/cvrbioinformatics/gluetools/general)**: This image contains the GLUE engine software and third-party dependencies like RAxML and MAFFT. Containers based on this image are used for interactive GLUE sessions.
 
+<br>
+
+* * * * *
+
 ## Steps to Install Docker-Based GLUE
 
 ### 1. Install Docker
