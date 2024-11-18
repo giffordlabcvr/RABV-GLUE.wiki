@@ -4,10 +4,15 @@
 
 2. **Download the RABV-GLUE Repository** Clone or download the RABV-GLUE repository.
 
-3. **Download & Load the Prebuilt Database** Prebuilt versions of the RABV-GLUE database are available here:
+3. **Download & Load the Prebuilt Database**
 
-| **RABV-GLUE core project** | Download [rabv_glue.sql.gz](http://rabv-glue.cvr.gla.ac.uk/rabv_glue_dbs/rabv_glue.sql.gz) |
-| **RABV-GLUE core project + NCBI-RABV-GLUE extension** | Download [ncbi_rabv_glue.sql.gz](http://rabv-glue.cvr.gla.ac.uk/rabv_glue_dbs/ncbi_rabv_glue.sql.gz) |
+Prebuilt versions of the RABV-GLUE database are available here:
+
+- **RABV-GLUE core project**:  
+  [Download rabv_glue.sql.gz](http://rabv-glue.cvr.gla.ac.uk/rabv_glue_dbs/rabv_glue.sql.gz)
+
+- **RABV-GLUE core project + NCBI-RABV-GLUE extension**:  
+  [Download ncbi_rabv_glue.sql.gz](http://rabv-glue.cvr.gla.ac.uk/rabv_glue_dbs/ncbi_rabv_glue.sql.gz)
 
 Select the appropriate build and download it. To load this database into your local MySQL system, use the following commands, adjusting to match your MySQL installation:
 
