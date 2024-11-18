@@ -30,9 +30,9 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 > [!NOTE]
 > The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
 
-### 3\. Install the rabv-GLUE Project
+### 3\. Install the RABV-GLUE Project
 
-Install the pre-built rabv-GLUE dataset into the `gluetools-mysql` container:
+Install the pre-built RABV-GLUE dataset into the `gluetools-mysql` container:
 
 
 ```
