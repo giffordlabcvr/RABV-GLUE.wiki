@@ -44,3 +44,4 @@ Alternatively, if you prefer to build the project locally from scratch, follow t
 The prebuilt database allows for quick setup, while the local build process allows for more customization.
 
 
+* * * * *
