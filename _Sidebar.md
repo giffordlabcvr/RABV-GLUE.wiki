@@ -37,7 +37,7 @@
 4. **[[Exporting Alignments]]**
 5. **[Mutation Frequencies](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Mutation-Frequencies)**
 6. **[Motif Scanning](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Motif-Scanning)**
-
+7. **[Batch Submission to GenBank](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Batch-Submission)**
 
 ## Reference
 
