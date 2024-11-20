@@ -47,7 +47,7 @@ docker exec gluetools-mysql installGlueProject.sh rabv_glue
 To install the database with all NCBI sequences included:
 
 ```
-docker exec gluetools-mysql installGlueProject.sh ncbi_hbv_glue
+docker exec gluetools-mysql installGlueProject.sh ncbi_rabv_glue
 ```
 
 ### 4\. Start a GLUE Shell Session
