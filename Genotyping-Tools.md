@@ -1,6 +1,6 @@
 ## Overview
 
- RABV-GLUE provides functionality for genotyping RABV sequences via **maximum likelihood**. Genotyping can be performed on any sequence of adequate length (typically >300 nucleotides are required for confident assignment). Any genomic region can be genotyped using the approach implemented in RABV-GLUE.
+RABV-GLUE provides functionality for genotyping RABV sequences via **maximum likelihood**. Genotyping can be performed on any sequence of adequate length (typically >300 nucleotides are required for confident assignment). Any genomic region can be genotyped using the approach implemented in RABV-GLUE.
 
 Classification is based on maximum likelihood clade assignment (MLCA) as implemented in GLUE. Sequences are classified into genotypes and subtypes defined via phylogenetic analysis of full-length reference genome sequences.
 
@@ -18,7 +18,13 @@ The genotyping process in RABV-GLUE can be executed through the command-line int
 
 ```
 Mode path: /project/rabv
-GLUE> module RABVMaxLikelihoodGenotyper genotype sequence -w "sequenceID = 'HM449618'"
+Option load-save-path: /opt/gluetools/projects/exampleProject
+GLUE> module RABVMaxLikelihoodGenotyper genotype sequence -w "sequenceID = 'AF325480'"
++=======================+=======================+=======================+
+|       queryName       | major_cladeFinalClade | minor_cladeFinalClade |
++=======================+=======================+=======================+
+| ncbi-refseqs/AF325480 | AL_Africa-2           | -                     |
++=======================+=======================+=======================+
 ```
 
 This command processes the sequences in the specified FASTA file and outputs the assigned genotype and subtype clades for each sequence:
