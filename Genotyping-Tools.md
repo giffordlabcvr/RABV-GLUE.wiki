@@ -20,21 +20,16 @@ The genotyping process in RABV-GLUE can be executed through the command-line int
 Mode path: /project/rabv
 Option load-save-path: /opt/gluetools/projects/exampleProject
 GLUE> module RABVMaxLikelihoodGenotyper genotype sequence -w "sequenceID = 'AF325480'"
-+=======================+=======================+=======================+
-|       queryName       | major_cladeFinalClade | minor_cladeFinalClade |
-+=======================+=======================+=======================+
-| ncbi-refseqs/AF325480 | AL_Africa-2           | -                     |
-+=======================+=======================+=======================+
 ```
 
 This command processes the sequences in the specified FASTA file and outputs the assigned genotype and subtype clades for each sequence:
 
 ```
-+============================+====================+===================+
-|         queryName          | genotypeFinalClade | subtypeFinalClade |
-+============================+====================+===================+
-| ncbi-nuccore-RABV/HM449618 | AL_TREE_RABV_A     | AL_TREE_RABV_A8   |
-+============================+====================+===================+
++=======================+=======================+=======================+
+|       queryName       | major_cladeFinalClade | minor_cladeFinalClade |
++=======================+=======================+=======================+
+| ncbi-refseqs/AF325480 | AL_Africa-2           | -                     |
++=======================+=======================+=======================+
 ```
 
 ### The MLCA Algorithm
