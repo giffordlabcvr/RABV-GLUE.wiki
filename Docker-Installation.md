@@ -36,12 +36,15 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 
 ### 3\. Install the RABV-GLUE Project
 
-Install the pre-built RABV-GLUE dataset into the `gluetools-mysql` container:
+Install the pre-built RABV-GLUE dataset into the `gluetools-mysql` container. To install the minimal database:
 
 
 ```
 docker exec gluetools-mysql installGlueProject.sh rabv_glue
 ```
+
+
+
 
 ### 4\. Start a GLUE Shell Session
 
