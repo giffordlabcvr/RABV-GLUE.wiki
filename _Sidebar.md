@@ -23,11 +23,6 @@
 3. **[[Sequence Data]]**
 4. **[[Genotyping Tools]]**
 
-## NCBI Extension Project
-
-1. **[[Sequence Data]]**
-2. **[[Lineage assignment]]**
-3. **[[Alignments]]**
 
 ## Usage
 
