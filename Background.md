@@ -2,6 +2,8 @@
 
 <br>
 
+<br>
+
 ## Rabies Virus 
 
 Rabies virus (RABV) causes around 59,000 deaths each year and exceeds $8.6 billion in annual costs. While rabies can affect all mammals, up to 99% of human cases result from bites by infected domestic dogs, and vaccination of dogs is a vital component of control strategies. Because canine infections usually originate in wildlife, genomic surveillance is crucial for detecting and monitoring potential wildlife reservoirs. 
