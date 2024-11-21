@@ -1,8 +1,10 @@
-RABV-GLUE requires **GLUE**.
+RABV-GLUE requires **[GLUE](https://github.com/giffordlabcvr/gluetools)**.
 
 **GLUE** can be installed **Natively** (i.e. running directly on your system) or in a **[Docker](https://www.docker.com/)** container. 
 
-### Native Install
+* * * * *
+
+## Native Install
 
 * * * * *
 
@@ -10,7 +12,7 @@ The **[Native Install](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Native-
 
 Several GLUE functions also require integration of external software including **BLAST+**, **MAFFT** & **RAxML**. Each of these will need to be installed separately if installing GLUE natively.
 
-### Docker Install
+## Docker Install
 
 * * * * *
 
@@ -18,3 +20,4 @@ The **[Docker Container](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Docke
 
 **Docker** is an open-source platform that automates the deployment of applications within lightweight, portable containers. These containers package an application along with all its dependencies, libraries, and configurations, ensuring that it can run consistently across different environments, from local machines to cloud servers, without compatibility issues. This makes Docker especially useful for simplifying software installation and enhancing reproducibility. 
 
+* * * * *
