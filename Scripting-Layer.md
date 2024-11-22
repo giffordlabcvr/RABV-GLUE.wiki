@@ -29,7 +29,9 @@ The version of JavaScript which is available for use within the GLUE scripting l
 
 Contrary to what you might expect, the GLUE engine is not written in JavaScript; it is actually written in Java, which is a different language altogether. JavaScript programs within GLUE projects interact with the GLUE engine purely via the [GLUE command layer](http://glue-tools.cvr.gla.ac.uk/#/commandLayer).
 
-### Your first JavaScript program: logging to the console
+* * * * *
+
+## Your first JavaScript program: logging to the console
 
 We will create some JavaScript programs and run them within GLUE. Please ensure you have the GLUE [example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject) in place, as some of the examples rely on this. For your first JavaScript program, use a text editor to create a file within the `exampleProject` directory called `helloWorld.js`. Paste the following code into the file, and save it:
 
