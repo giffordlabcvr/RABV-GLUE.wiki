@@ -4,9 +4,7 @@ GLUE's **[core schema](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Project-D
 
 To accommodate these auxiliary data, GLUE allows **schema extensions**. Schema extensions enable the addition of new fields to existing objects, the creation of custom tables (new object types), and the establishment of custom relational links between tables. This flexible mechanism allows users to extend the database schema on a per-project basis, using a streamlined set of concepts and commands.
 
-#### Potential Applications of Schema Extensions
-
-Schema extensions in GLUE can be applied to model various types of data, including:
+**Potential Applications of Schema Extensions:** Schema extensions in GLUE can be applied to model various types of data, including:
 
 -   **Host species of the virus**, grouped taxonomically.
 -   **Patient-related data**, such as sequences collected from the same patient at different times.
