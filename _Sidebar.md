@@ -18,7 +18,7 @@
 
 ## Core Project
 
-1. **[[Schema Extensions]](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Database-Schema-Extensions)****
+1. **[[Schema Extensions]](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Database-Schema-Extensions)**
 2. **[[Genome Features]]**
 3. **[[Sequence Data]]**
 4. **[[Genotyping Tools]]**
