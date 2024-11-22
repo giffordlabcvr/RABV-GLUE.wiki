@@ -279,7 +279,10 @@ glue.inMode("/reference/"+refSeqName+"/feature-location/"+featureName, function(
 
 Note that the mode-wrapping feature that is available in the command line interpreter cannot be used within the scripting layer; `glue.inMode` must be used to change modes.
 
-### Using underscore.js
+
+* * * * *
+
+## Using underscore.js
 
 [Underscore.js](http://underscorejs.org/) is a general-purpose library containing a set of functional programming utilities which are absent from ECMAScript 5.1. It is not strictly necessary to use underscore.js in the GLUE scripting layer but we have found to be useful and so we have built underscore.js into GLUE so that it is always available. For example here we use the `_.each` utility from underscore.js to iterate over a list using a function:
 
