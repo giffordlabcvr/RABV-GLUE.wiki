@@ -3,6 +3,10 @@ The **GLUE scripting layer** allows you to add custom logic to your GLUE project
 -   To execute a step in your project build. Using the scripting layer here means the build can use more complex, dynamic logic.
 -   To perform some analysis of project data. The scripting layer may access any part of the GLUE project, using any GLUE command, so it can be used to execute code associated with a research question.
 
+* * * * *
+
+## Contents
+
 **The key aspects of the scripting layer are covered below**
 
 - **[JavaScript background](#javascript-background)**
@@ -12,7 +16,9 @@ The **GLUE scripting layer** allows you to add custom logic to your GLUE project
 - **[Encapsulating JavaScript programs as modules](#encapsulating-javascript-programs-as-modules)**
 
 
-### JavaScript background
+* * * * *
+
+## JavaScript background
 
 JavaScript is a high-level, dynamic, general-purpose interpreted programming language. It is widely used, within web browsers, for server-side development and elsewhere. Consequently, there are plenty of books and online resources for learning JavaScript, and these provide the best way to learn JavaScript. Some options are:
 
@@ -63,7 +69,10 @@ OK
 
 ```
 
-### Invoking GLUE commands from JavaScript
+
+* * * * *
+
+## Invoking GLUE commands from JavaScript
 
 The `glue` object also provides functions for invoking GLUE commands. In your text editor, create a file within the `exampleProject` directory called `listProjects.js`, containing this code:
 
@@ -283,7 +292,9 @@ _.each(features, function(feature) {
 
 ```
 
-### Encapsulating JavaScript programs as modules
+* * * * *
+
+## Encapsulating JavaScript programs as modules
 
 As we have seen, the [run script](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/run_script) command can be used to run JavaScript programs directly from a file. The [ecmaFunctionInvoker](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/ecmaFunctionInvoker) module type provides an additional mechanism for running JavaScript programs, encapsulated as [GLUE modules](http://glue-tools.cvr.gla.ac.uk/#/modules). This has several benefits:
 
@@ -407,3 +418,6 @@ Mode path: /project/example
 GLUE>
 
 ```
+
+
+* * * * *
