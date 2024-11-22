@@ -261,9 +261,7 @@ The `multi-set field` command allows setting a field value across a group of obj
 
 Field values and link targets can be populated from GenBank XML using the `genbankXmlPopulator` module or from tabular data using the `textFilePopulator` module.
 
-* * * * *
-
-## Scripting for Bulk Operations
+### Scripting for Bulk Operations
 
 GLUE's **[scripting layer](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Scripting-Layer)** provides flexibility for bulk operations. For example, the following JavaScript program populates the `m49_sub_region` table using a tabular data file:
 
