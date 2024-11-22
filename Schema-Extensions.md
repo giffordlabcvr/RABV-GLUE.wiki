@@ -107,6 +107,7 @@ GLUE> set field display_name Ruritania
 GLUE> set field development_status developed
 ```
 
+* * * * *
 
 ## Querying Custom Tables and Fields
 
