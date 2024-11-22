@@ -144,11 +144,11 @@ GLUE> list sequence --whereClause "m49_country.m49_region.id = 'europe'" sequenc
 
 This command selects sequences where the country belongs to the Europe region, displaying their sequence IDs and country names.
 
-### Populating Link Targets
+## Populating Link Targets
 
 Once a link is defined, objects in the project database can be associated via the link using specific GLUE commands in custom object mode.
 
-#### Setting Link Targets on the "ONE" End
+### Setting Link Targets on the "ONE" End
 
 The `set link-target` command associates an object with the "ONE" end of a link. For example, to associate the country Ruritania with the Eastern Europe sub-region:
 
