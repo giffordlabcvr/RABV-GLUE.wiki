@@ -4,6 +4,8 @@ GLUE's **[core schema](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Project-D
 
 To accommodate these auxiliary data, GLUE allows **schema extensions**. Schema extensions enable the addition of new fields to existing objects, the creation of custom tables (new object types), and the establishment of custom relational links between tables. This flexible mechanism allows users to extend the database schema on a per-project basis, using a streamlined set of concepts and commands.
 
+* * * * *
+
 ## Potential Applications of Schema Extensions
 
 Schema extensions in GLUE can be applied to model various types of data, including:
@@ -20,6 +22,7 @@ The Entity-Relationship diagram below demonstrates the schema extension used in 
 
 ![RABV-GLUE schema extensions](./images/exampleSchemaExtension.png)
 
+* * * * *
 
 ## Key Aspects of Schema Extensions
 
@@ -33,6 +36,8 @@ The key elements involved in working with schema extensions are:
 - [Populating link targets](#populating-link-targets)
 - [Querying link targets](#querying-link-targets)
 - [Bulk population of schema extensions](#bulk-population-of-schema-extensions)
+
+* * * * *
 
 ## Defining Custom Tables and Fields
 
@@ -86,6 +91,8 @@ table sequence
 exit
 ```
 
+* * * * *
+
 ## Populating Custom Tables and Fields
 
 Once defined, custom tables and fields can be populated with data using GLUE commands. For example, to add a new country "Ruritania" (ISO code RUR) to the `m49_country` table:
@@ -116,6 +123,8 @@ To list custom objects, like M.49 sub-regions, and configure result columns:
 GLUE> list custom-table-row m49_sub_region id m49_code display_name
 ```
 
+* * * * *
+
 ## Defining Custom Relational Links
 
 Relational links model relationships between objects, such as linking a Sequence to its country of origin. Links are created using the `create link` command, specifying the source and destination tables:
@@ -143,6 +152,8 @@ GLUE> list sequence --whereClause "m49_country.m49_region.id = 'europe'" sequenc
 ```
 
 This command selects sequences where the country belongs to the Europe region, displaying their sequence IDs and country names.
+
+* * * * *
 
 ## Populating Link Targets
 
@@ -184,6 +195,8 @@ GLUE> add link-target m49_country custom-table-row/m49_country/RUR
 OK
 (1 CustomTableObject_example_m49_sub_region updated)
 ```
+
+* * * * *
 
 ## Querying Link Targets
 
@@ -231,6 +244,8 @@ Mode path: /project/example
 GLUE> list custom-table-row m49_country --whereClause "m49_sub_region.id = 'eastern_europe'" id display_name 
 ```
 
+* * * * *
+
 ## Bulk Population of Schema Extensions
 
 While fine-grained commands are useful for testing and small-scale operations, bulk population of field values and link targets is often more practical for larger datasets.
@@ -242,6 +257,8 @@ The `multi-set field` command allows setting a field value across a group of obj
 ### Populating from GenBank XML and Tabular Data
 
 Field values and link targets can be populated from GenBank XML using the `genbankXmlPopulator` module or from tabular data using the `textFilePopulator` module.
+
+* * * * *
 
 ## Scripting for Bulk Operations
 
