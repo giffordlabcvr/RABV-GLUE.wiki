@@ -142,6 +142,8 @@ create link m49_country m49_sub_region --multiplicity MANY_TO_ONE
 
 These links align with the associations shown in the schema extension's entity-relationship diagram.
 
+* * * * *
+
 ## Source and Destination Link Names
 
 Relational links have source and destination link names, which are used for referencing the link in commands. For example, to filter sequences by country of origin:
