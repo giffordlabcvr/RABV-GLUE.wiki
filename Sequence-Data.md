@@ -1,4 +1,3 @@
-## Sequence Data
 
 
 <img src="images/rabv-phylogeny.png" align="right" alt=""/>
