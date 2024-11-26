@@ -26,11 +26,29 @@
 6. **[Motif Scanning](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Motif-Scanning)**
 7. **[Batch Submission to GenBank](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Batch-Submission)**
 
-## Reference
+* * * * *
+
+## GLUE User Guide
+
+1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
+3. **[Modules](https://github.com/giffordlabcvr/gluetools/wiki/Modules)**
+4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
+5. **[Variations](https://github.com/giffordlabcvr/gluetools/wiki/Variations)**
+6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
+7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
+
+## Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
 3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
-4. **[MADDOG](https://github.com/KathrynCampbell/MADDOG)**
+
+* * * * *
+
+## Related
+
+1. **[MADDOG](https://github.com/KathrynCampbell/MADDOG)**
+2. **[Zero by 30](https://www.who.int/publications/i/item/9789241513838)**
 
 * * * * *
