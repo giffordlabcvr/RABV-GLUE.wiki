@@ -7,14 +7,6 @@
 4. **[[Native Installation]]**
 5. **[Usage](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Usage-Overview)**
 
-## GLUE Concepts
-
-1. **[[Project Data Model]]**
-2. **[[Command Layer]]**
-3. **[Schema Extensions](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Schema-Extensions)**
-4. **[Alignment Tree](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Alignment-Tree)**
-5. **[[Variations]]**
-6. **[[Scripting Layer]]**
 
 ## Core Project
 
