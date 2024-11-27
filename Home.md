@@ -1,7 +1,5 @@
 Welcome to the **[RABV-GLUE](https://github.com/giffordlabcvr/RABV-GLUE)** User Guide!
 
-## Project Overview
-
 **RABV-GLUE is a **[GLUE](http://glue-tools.cvr.gla.ac.uk/)** project developed to support comparative genomic analysis of rabies virus (RABV)**.
 
 
