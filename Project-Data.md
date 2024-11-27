@@ -19,3 +19,11 @@ The rabies virus (RABV) genome is a single-stranded, negative-sense RNA virus fr
 -   **Leader sequence**: A non-coding sequence at the 3' end of the genome, involved in transcription regulation and genome replication.
 -   **Intergenic regions**: Small non-coding sequences between ORFs that contain signals for transcription termination, polyadenylation, and reinitiation.
 -   **Trailer sequence**: A non-coding region at the 5' end of the genome, important for replication initiation and packaging of the viral genome into new virions.
+
+## Sequence Data
+
+<img src="images/rabv-phylogeny.png" align="right" alt=""/>
+
+> Reference sequences were defined based on a study by [Troupin *et al*](https://doi.org/10.1371/journal.ppat.1006041). Above is shown a phylogeny from this study, constructed from an alignment of complete RABV genomes. Reference sequences were selected to represent all major and minor lineages defined in this study. 
+
+* * * * *
