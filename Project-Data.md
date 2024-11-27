@@ -1,4 +1,4 @@
-### Overview
+## Genome Features
 
 Genome features included in RABV-GLUE are defined in **[this project build file](https://github.com/giffordlabcvr/RABV-GLUE/blob/master/glue/rabvFeatures.glue)**.
 
