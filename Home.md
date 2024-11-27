@@ -8,6 +8,7 @@ Welcome to the **[RABV-GLUE](https://github.com/giffordlabcvr/RABV-GLUE)** User 
 **RABV-GLUE** leverages the GLUE software framework - a flexible, extensible, and standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, RABV-GLUE facilitates  computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
 * * * * *
+
 ## Key Features
 
 1. **Comprehensive Genomic Database**: RABV-GLUE provides a robust foundation for comparative genomics research. It integrates a curated collection of hepadnavirus sequences from all known species, and can be extended to incorporate sequences from endogenous hepadnaviruses.
