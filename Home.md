@@ -1,14 +1,14 @@
 Welcome to the **[RABV-GLUE](https://github.com/giffordlabcvr/RABV-GLUE)** User Guide!
 
-### Project Overview
+## Project Overview
 
 **RABV-GLUE is a **[GLUE](http://glue-tools.cvr.gla.ac.uk/)** project developed to support comparative genomic analysis of rabies virus (RABV)**.
 
 
-
 **RABV-GLUE** leverages the GLUE software framework - a flexible, extensible, and standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, RABV-GLUE facilitates  computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
-### Key Features
+* * * * *
+## Key Features
 
 1. **Comprehensive Genomic Database**: RABV-GLUE provides a robust foundation for comparative genomics research. It integrates a curated collection of hepadnavirus sequences from all known species, and can be extended to incorporate sequences from endogenous hepadnaviruses.
 2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
@@ -17,7 +17,9 @@ Welcome to the **[RABV-GLUE](https://github.com/giffordlabcvr/RABV-GLUE)** User 
 5. **Extensible Platform**: The resource is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
 6. **Reproducible Workflows**: Designed to ensure reproducibility, RABV-GLUE enables users to save and share their analyses, allowing for collaboration and transparent research practices.
 
-### Getting Started
+* * * * *
+
+## Getting Started
 
 To begin using RABV-GLUE for comparative genomic analysis, follow these steps:
 
