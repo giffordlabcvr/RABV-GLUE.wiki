@@ -17,13 +17,12 @@
 
 ## Usage
 
-1. **[Introduction](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Introduction)**
-2. **[Database Query & Export](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Database-Queries)**
-3. **[[Exporting Sequences]]**
-4. **[[Exporting Alignments]]**
-5. **[Mutation Frequencies](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Mutation-Frequencies)**
-6. **[Motif Scanning](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Motif-Scanning)**
-7. **[Batch Submission to GenBank](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Batch-Submission)**
+1. **[Database Query & Export](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Database-Queries)**
+2. **[[Exporting Sequences]]**
+3. **[[Exporting Alignments]]**
+4. **[Mutation Frequencies](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Mutation-Frequencies)**
+5. **[Motif Scanning](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Motif-Scanning)**
+6. **[Batch Submission to GenBank](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Batch-Submission)**
 
 * * * * *
 
