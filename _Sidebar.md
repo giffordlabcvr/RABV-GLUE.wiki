@@ -12,8 +12,7 @@
 
 1. **[Schema Extensions](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Database-Schema-Extensions)**
 2. **[[Project Data]]**
-3. **[[Sequence Data]]**
-4. **[[Genotyping Tools]]**
+3. **[[Genotyping Tools]]**
 
 
 ## Usage
