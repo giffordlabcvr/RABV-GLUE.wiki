@@ -11,7 +11,7 @@ GLUE is packaged into two Docker images:
 
 * * * * *
 
-## Steps to Install Docker-Based RABV-GLUE
+## Steps to Install Docker-Based AAV-Atlas
 
 ### 1. Install Docker
    
@@ -32,23 +32,16 @@ Create and start the `gluetools-mysql` container:
 docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
 ```
 > [!NOTE]
-> The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
+> The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage between GLUE sessions.
 
-### 3\. Install the RABV-GLUE Project
+### 3\. Install the AAV-Atlas Project
 
-Now install the pre-built RABV-GLUE dataset into the `gluetools-mysql` container. 
-
-To install the minimal database:
+Now install the pre-built AAV-Atlas dataset into the `gluetools-mysql` container. 
 
 ```
-docker exec gluetools-mysql installGlueProject.sh rabv_glue
+docker exec gluetools-mysql installGlueProject.sh aav_atlas
 ```
 
-To install the database with all NCBI sequences included:
-
-```
-docker exec gluetools-mysql installGlueProject.sh ncbi_rabv_glue
-```
 
 ### 4\. Start a GLUE Shell Session
 
@@ -67,30 +60,24 @@ docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gl
 You will enter an interactive GLUE shell session:
 
 ```
-GLUE Version 1.1.113
-Copyright (C) 2018 The University of Glasgow
-This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you
-are welcome to redistribute it under certain conditions. For details see
-GNU Affero General Public License v3: http://www.gnu.org/licenses/
-
 Mode path: /
 Option load-save-path: /opt/gluetools/projects/exampleProject
 GLUE>
 ```
 
-You should see the rabv project when you tell the console to list projects as follows:
+You should see the aav project when you tell the console to list projects as follows:
 
 ```
-GLUE> list project
-+======+===============================================+
-| name |                  description                  |
-+======+===============================================+
-| rabv | Core GLUE project for the rabies virus (RABV) |
-+======+===============================================+
+GLUE> list project 
++======+====================================================+
+| name |                    description                     |
++======+====================================================+
+| aav  | A GLUE project for adeno-associated viruses (A...  |
++======+====================================================+
 Projects found: 1
 ```
 
-This User Guide contains detailed instructions on how to interact with the rabv project. See [here](https://github.com/giffordlabcvr/RABV-GLUE/wiki/Usage-Overview) for an overview.
+This User Guide contains detailed instructions on how to interact with the aav project. See [here](https://github.com/giffordlabcvr/AAV-Atlas/wiki/Usage-Overview) for an overview.
 
 <br>
 
@@ -123,10 +110,10 @@ The working directory for the `gluetools` container defaults to the example proj
 --workdir /opt/gluetools/projects/my_glue_project
 ```
 
-For example, to create a working directory for a RABV project:
+For example, to create a working directory for a aav project:
 
 ```
-docker run --rm -it --name gluetools --volume /path/to/file/:/opt/rabv --workdir /opt/rabv --link gluetools-mysql cvrbioinformatics/gluetools:latest
+docker run --rm -it --name gluetools --volume /path/to/file/:/opt/aav --workdir /opt/aav --link gluetools-mysql cvrbioinformatics/gluetools:latest
 ```
 
 When using this setup, the GLUE shell will use the specified working directory:
@@ -140,7 +127,7 @@ are welcome to redistribute it under certain conditions. For details see
 GNU Affero General Public License v3: http://www.gnu.org/licenses/
 
 Mode path: /
-Option load-save-path: /opt/rabv
+Option load-save-path: /opt/aav
 ```
 
 <br>
